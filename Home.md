@@ -5,11 +5,12 @@ A set of Sass modules that abstract common functionality to aid rapid developmen
 
 <table>
     <tr>
-        <td><img height="64" alt="Alapnian Sass Throw" src="packages/throw/icon.png"/></td>
+        <td><img height="64" alt="Alapnian Sass Throw" src="packages/throw/icon.svg"/></td>
         <td>
-            <h3><a target="_blank" href="packages/throw/README.md">Throw Module</a></h3>
+            <p>
+                <strong><a target="_blank" href="packages/throw/README.md">Throw Module</a></strong>
+            </p>
             <p>Provides Sass functions to standardize exception messages.</p>
-            <p><small><a target="_blank" href="">Learn more</a></small></p>
         </td>
     </tr>
 </table>
